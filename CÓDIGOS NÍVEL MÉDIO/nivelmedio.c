@@ -10,7 +10,7 @@ int main(){
     */
 
     int numero1, numero2;
-    int soma, subtracao, multiplicacao, divisao
+    int soma, subtracao, multiplicacao, divisao;
 
     printf("Entre com o numero 1: \n");
     scanf("%d", &numero1);
@@ -21,17 +21,17 @@ int main(){
     soma = numero1 + numero2;
 
     // Operação Subtração
-    subtracao = numero1 - numero2
+    subtracao = numero1 - numero2;
 
     // Operação Multiplicação
-    multiplicacao = numero1 * numero2
+    multiplicacao = numero1 * numero2;
 
     //Operação Divisão
-    divisao = numero1 / numero2
+    divisao = numero1 / numero2;
 
-    prinft("A soma é: %d\n", soma);
-    prinft("A subtração é: %d\n", subtracao);
-    prinft("A multiplicação é: %d\n", multiplicacao);
-    prinft("A divisão é: %d\n", divisao);
-    
+    printf("A soma é: %d\n", soma);
+    printf("A subtração é: %d\n", subtracao);
+    printf("A multiplicação é: %d\n", multiplicacao);
+    printf("A divisão é: %d\n", divisao);
+
 }
