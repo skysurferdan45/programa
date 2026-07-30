@@ -11,11 +11,29 @@ int main(){
     Pós-decremento a--
     */
 
-    int numero = 1;
-
+    int numero1 = 1, resultado;
     printf("Antes incremento: %d\n", numero1);
-    numero1++;
-    printf("Apos incremento: %d\n", numero1);
 
+    //numero1 = numero1 +1
+    //numero1 += 1;
+    //Pos incremento:
+    //Resultado = numero1;
+    //Numero++;
+    resultado = numero1++;
+   //printf("Apos incremento: %d\n", numero1 );
+   printf("Apos Pós-incremento - Numero 1: %d - Resultado: %d\n", numero1, resultado);
 
-}
+    resultado = ++numero1;
+    printf("Apos Pré-incremento - Numero 1: %d - Resultado: %d\n", numero1, resultado);
+
+    //numero1 = numero1 - 1;
+    //numero1 -= 1;
+   // numero1--;
+   // printf(Apos decremento: %n", numero1)
+   resultado = numero1--;
+     printf("Apos Pós-decremento - Numero 1: %d - Resultado: %d\n", numero1, resultado);
+     
+      resultado = --numero1;
+     printf("Apos Pré-decremento - Numero 1: %d - Resultado: %d\n", numero1, resultado);
+
+    }
